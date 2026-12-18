@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thirkadharshini S | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="network" aria-hidden="true"></canvas>
+
+  <header>
+    <div class="logo"><span class="logo-mark">&lt;/&gt;</span>Thirkadharshini <b>S</b></div>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#javascript">JavaScript</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode">🌙</button>
+  </header>
+
+  <main>
+    <section id="home">
+      <div class="hero-text">
+        <p class="welcome">Welcome to my portfolio</p>
+        <h1 class="grad">Thirkadharshini S</h1>
+        <p class="role">Computer Science and Engineering Student</p>
+        <ul class="chips" aria-label="Interests">
+          <li>Web Development</li>
+          <li>Problem Solving</li>
+          <li>Data &amp; Security</li>
+        </ul>
+        <p class="caption">Turning curiosity into code, one project at a time. Passionate about building simple, secure and useful technology.</p>
+        <p class="college">&#128205; VSB College of Engineering Technical Campus, Coimbatore</p>
+        <div class="hero-actions">
+          <a class="btn" href="#projects">View My Work</a>
+          <a class="btn btn-outline" href="#contact">Contact Me</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>3</b><span>Projects</span></div>
+          <div class="stat"><b>5</b><span>Skills</span></div>
+          <div class="stat"><b>2026</b><span>Winter Internship</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="avatar-wrap">
+          <div class="avatar-ring">
+          <img src="profile.jpg" width="600" height="600" alt="Photo of Thirkadharshini S in a blazer">
+          </div>
+          <span class="float-badge b1" aria-hidden="true">&lt;/&gt;</span>
+          <span class="float-badge b2" aria-hidden="true">{ }</span>
+          <span class="float-badge b3" aria-hidden="true">&#128161;</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <p>Hello! I am <strong>Thirkadharshini S</strong>, a Computer Science and Engineering student at VSB College of Engineering Technical Campus, Coimbatore.</p>
+      <p>I believe technology should make life simpler and safer for everyone. I enjoy solving problems with code, building web pages, and exploring data and security. Every project is a chance for me to learn something new, and I am working hard to grow into a developer who creates meaningful solutions.</p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="skill-list">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Python</li>
+        <li>Java</li>
+        <li>C Programming</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="cards">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🌾</div>
+          <h3>AI - Yield Optimization</h3>
+          <p>Uses smart data analysis to help improve crop yield and make better use of resources.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🛡️</div>
+          <h3>Secure Data Wiping for Trustworthy IT Asset Recycling</h3>
+          <p>Permanently erases data from old devices so they can be recycled safely without leaking information.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🎨</div>
+          <h3>Personal Portfolio</h3>
+          <p>A responsive multi-section website that introduces me, my skills and my work.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="javascript">
+      <h2>JavaScript Basics</h2>
+      <div class="js-note">
+        <p>Variables are named containers that store information, such as the current theme or an email address. Functions are reusable blocks of code that do one job whenever they are called, like switching to dark mode. Events are things that happen on the page, for example a click, a scroll or a form submit. JavaScript listens for an event, runs a function, and uses variables to change what the visitor sees. Together these three ideas turn a plain page into an interactive one, and I practised them here by adding a theme button, a form check and a back-to-top button.</p>
+        <p>Learn more: <a href="https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps" target="_blank" rel="noopener">MDN &ndash; JavaScript first steps</a></p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <form id="contactForm" action="#" method="post" novalidate>
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name" aria-describedby="nameError">
+        <p class="error-msg" id="nameError" role="alert"></p>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" aria-describedby="emailError">
+        <p class="error-msg" id="emailError" role="alert"></p>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Write your message" aria-describedby="messageError"></textarea>
+        <p class="error-msg" id="messageError" role="alert"></p>
+        <button class="btn" type="submit">Send Message</button>
+        <p class="form-status" id="formStatus" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Thirkadharshini S | VSB College of Engineering Technical Campus, Coimbatore</p>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">&uarr;</button>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
